@@ -1,3 +1,10 @@
+## 1.5.5265 (2026-12-01)
+
+### Bug Fixes
+
+- Added new version: 2.3000.1056670190-alpha ([5b1147c](https://github.com/wppconnect-team/wa-version/commit/5b1147cc0213ed550f77442f0c6df769e18381c6))
+- Removed outdated version: 2.3000.1048960956-alpha ([57d1a28](https://github.com/wppconnect-team/wa-version/commit/57d1a28db798e0bdf10af422b9bb8b7cab482538))
+
 ## [1.5.5264](https://github.com/wppconnect-team/wa-version/compare/v1.5.5263...v1.5.5264) (2026-12-01)
 
 ### Bug Fixes
