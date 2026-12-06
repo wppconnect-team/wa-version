@@ -53,7 +53,7 @@
     "eslint-plugin-prettier": "^5.5.7",
     "execa": "~5.1.1",
     "husky": "^9.1.7",
-    "js-yaml": "^5.5.0",
+    "js-yaml": "^5.5.1",
     "prettier": "^3.10.2",
     "pretty-quick": "^4.2.2",
     "release-it": "^21.1.3",
