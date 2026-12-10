@@ -1,3 +1,13 @@
+## 1.5.5285 (2026-12-10)
+
+### Bug Fixes
+
+- Added new version: 2.3000.1058283154-alpha ([574d837](https://github.com/wppconnect-team/wa-version/commit/574d837b527121a9a94c3d1cd9d9d38e917b9406))
+- **deps:** synchronize minimatch compatibility engine 11.0.12 ([f37c3e7](https://github.com/wppconnect-team/wa-version/commit/f37c3e72038107ad0a59e49a198748a096ad232d))
+- Removed outdated version: 2.3000.1049839371-alpha ([b1684b6](https://github.com/wppconnect-team/wa-version/commit/b1684b61d8e387fb9e3918c9fc836bb72c540162))
+- Removed outdated version: 2.3000.1049861608-alpha ([1140369](https://github.com/wppconnect-team/wa-version/commit/1140369cb0a50790bd70dfdba540c706990bdde2))
+- Removed outdated version: 2.3000.1049905506-alpha ([a943a7b](https://github.com/wppconnect-team/wa-version/commit/a943a7b20676fd1741a5691484d3ab94d602472a))
+
 ## [1.5.5284](https://github.com/wppconnect-team/wa-version/compare/v1.5.5283...v1.5.5284) (2026-12-09)
 
 ### Bug Fixes
