@@ -27,7 +27,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v7
         with:
-          node-version: 26.15.0
+          node-version: 26.15.1
           cache: npm
       - name: Install Dependencies
         run: npm ci
@@ -54,7 +54,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v7
         with:
-          node-version: 26.15.0
+          node-version: 26.15.1
       - name: Get npm cache directory
         id: npm-cache
         run: |
