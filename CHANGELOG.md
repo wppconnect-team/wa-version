@@ -1,3 +1,14 @@
+## 1.5.5326 (2026-12-23)
+
+### Bug Fixes
+
+- Added new version: 2.3000.1060589720-alpha ([40693d9](https://github.com/wppconnect-team/wa-version/commit/40693d99a0b88c634a16ec6c1bf3a64fdd908891))
+- **deps:** refresh the packed minimatch 11.0.22 adapter ([#821](https://github.com/wppconnect-team/wa-version/issues/821)) ([c7a7de0](https://github.com/wppconnect-team/wa-version/commit/c7a7de00736944531156f15eea387fa2b96f2377))
+- Removed outdated version: 2.3000.1051456098-alpha ([e3f2b99](https://github.com/wppconnect-team/wa-version/commit/e3f2b994701076c35c1d6fe5f9ed7839922cbe4a))
+- Removed outdated version: 2.3000.1051464192-alpha ([e321098](https://github.com/wppconnect-team/wa-version/commit/e32109884b7ff85bc28d00354cf86168ba1cfbcc))
+- Removed outdated version: 2.3000.1051480189-alpha ([8165b1c](https://github.com/wppconnect-team/wa-version/commit/8165b1cfde21ffc11793f8441742864c71df8d5a))
+- Removed outdated version: 2.3000.1051490348-alpha ([3bf69ad](https://github.com/wppconnect-team/wa-version/commit/3bf69ad57ef8ec58a13e397579d8a4d8c116b0e2))
+
 ## [1.5.5325](https://github.com/wppconnect-team/wa-version/compare/v1.5.5324...v1.5.5325) (2026-12-23)
 
 ### Bug Fixes
